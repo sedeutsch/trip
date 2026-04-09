@@ -1,0 +1,1495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Our 25th Anniversary — Colorado</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --mountain: #1a3a5c;
+    --forest: #2d5a27;
+    --sand: #c4892a;
+    --rust: #8b3a1e;
+    --cream: #faf8f4;
+    --text: #1a1a2e;
+    --muted: #6b7280;
+    --light-blue: #e8f0f8;
+    --light-gold: #fdf3e0;
+    --white: #ffffff;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+  body {
+    font-family: 'Lato', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* ── COVER ───────────────────────────────────────────────────────────── */
+  .cover {
+    position: relative;
+    height: 100vh;
+    min-height: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    overflow: hidden;
+  }
+
+  .cover-bg {
+    position: absolute;
+    inset: 0;
+    background-image: url('https://assets.roadrunner.travel/img/2022/11/Gunnison-3.jpg');
+    background-size: cover;
+    background-position: center 30%;
+    transform: scale(1.05);
+    animation: slowzoom 20s ease-in-out infinite alternate;
+  }
+
+  @keyframes slowzoom {
+    from { transform: scale(1.05); }
+    to   { transform: scale(1.12); }
+  }
+
+  .cover-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to bottom,
+      rgba(10,25,45,0.2) 0%,
+      rgba(10,25,45,0.1) 40%,
+      rgba(10,25,45,0.75) 75%,
+      rgba(10,25,45,0.95) 100%
+    );
+  }
+
+  .cover-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 0 24px 48px;
+    width: 100%;
+  }
+
+  .cover-eyebrow {
+    font-family: 'Lato', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--sand);
+    margin-bottom: 12px;
+    opacity: 0;
+    animation: fadeup 0.8s 0.3s forwards;
+  }
+
+  .cover-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 10vw, 56px);
+    font-weight: 700;
+    color: white;
+    line-height: 1.1;
+    margin-bottom: 8px;
+    opacity: 0;
+    animation: fadeup 0.8s 0.5s forwards;
+  }
+
+  .cover-title em {
+    font-style: italic;
+    color: #f0d080;
+  }
+
+  .cover-subtitle {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(16px, 4vw, 20px);
+    font-weight: 400;
+    font-style: italic;
+    color: rgba(255,255,255,0.85);
+    margin-bottom: 28px;
+    opacity: 0;
+    animation: fadeup 0.8s 0.7s forwards;
+  }
+
+  .cover-chips {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 32px;
+    opacity: 0;
+    animation: fadeup 0.8s 0.9s forwards;
+  }
+
+  .chip {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 100px;
+  }
+
+  .scroll-hint {
+    position: relative;
+    opacity: 0;
+    animation: fadeup 0.8s 1.2s forwards;
+    color: rgba(255,255,255,0.6);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .scroll-hint::after {
+    content: '';
+    display: block;
+    width: 1px;
+    height: 32px;
+    background: rgba(255,255,255,0.4);
+    margin: 8px auto 0;
+    animation: pulse-line 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse-line {
+    0%, 100% { opacity: 0.4; transform: scaleY(1); }
+    50% { opacity: 1; transform: scaleY(1.2); }
+  }
+
+  @keyframes fadeup {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ── OVERVIEW STRIP ──────────────────────────────────────────────────── */
+  .overview {
+    background: var(--mountain);
+    padding: 32px 20px;
+  }
+
+  .overview-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--sand);
+    margin-bottom: 16px;
+    text-align: center;
+  }
+
+  .overview-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    line-height: 1.7;
+    color: rgba(255,255,255,0.9);
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 28px;
+  }
+
+  .stat-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 12px;
+    overflow: hidden;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  .stat {
+    background: rgba(255,255,255,0.06);
+    padding: 16px 8px;
+    text-align: center;
+  }
+
+  .stat-value {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--sand);
+    display: block;
+  }
+
+  .stat-label {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.5);
+    margin-top: 2px;
+    display: block;
+  }
+
+  /* ── ROUTE PILLS ─────────────────────────────────────────────────────── */
+  .route-section {
+    padding: 36px 20px 24px;
+  }
+
+  .section-eyebrow {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--sand);
+    margin-bottom: 8px;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--mountain);
+    margin-bottom: 20px;
+    line-height: 1.2;
+  }
+
+  .route-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .route-item {
+    display: flex;
+    align-items: stretch;
+    gap: 16px;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.07);
+    position: relative;
+  }
+
+  .route-item:last-child { border-bottom: none; }
+
+  .route-day {
+    width: 36px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .day-num {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--light-blue);
+    color: var(--mountain);
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+
+
+  .route-connector {
+    width: 2px;
+    background: #e5e7eb;
+    flex: 1;
+    margin-top: 4px;
+  }
+
+  .route-info { flex: 1; padding-top: 4px; }
+
+  .route-place {
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--text);
+    margin-bottom: 2px;
+  }
+
+  .route-highlight {
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .route-hotel {
+    font-size: 11px;
+    color: var(--forest);
+    font-weight: 700;
+    margin-top: 3px;
+  }
+
+  /* ── DAY CARDS ───────────────────────────────────────────────────────── */
+  .days-section { padding: 0 0 40px; }
+
+  .day-card {
+    margin: 0 0 3px;
+    overflow: hidden;
+    background: white;
+  }
+
+  .day-hero {
+    position: relative;
+    height: 260px;
+    overflow: hidden;
+  }
+
+  .day-hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+  }
+
+  .day-card.expanded .day-hero img {
+    transform: scale(1.04);
+  }
+
+  .day-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, transparent 40%, rgba(0,0,0,0.75) 100%);
+  }
+
+  .day-hero-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px;
+  }
+
+  .day-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: 100px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+
+  .day-tag.mountain { background: rgba(26,58,92,0.85); color: #93c5fd; }
+  .day-tag.forest   { background: rgba(45,90,39,0.85); color: #86efac; }
+  .day-tag.sand     { background: rgba(196,137,42,0.85); color: #fef08a; }
+  .day-tag.rust     { background: rgba(139,58,30,0.85); color: #fca5a5; }
+
+  .day-tag.slate    { background: rgba(74,85,104,0.85); color: #e2e8f0; }
+
+  .day-hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+    line-height: 1.2;
+    margin-bottom: 4px;
+  }
+
+  .day-hero-sub {
+    font-size: 13px;
+    color: rgba(255,255,255,0.8);
+  }
+
+  .day-body {
+    padding: 20px;
+  }
+
+  .activities-list {
+    list-style: none;
+    margin-bottom: 20px;
+  }
+
+  .activities-list li {
+    padding: 8px 0 8px 20px;
+    position: relative;
+    font-size: 14px;
+    line-height: 1.55;
+    color: #374151;
+    border-bottom: 1px solid #f3f4f6;
+  }
+
+  .activities-list li:last-child { border-bottom: none; }
+
+  .activities-list li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--sand);
+    font-weight: 700;
+    font-size: 12px;
+    top: 10px;
+  }
+
+  .hotel-block {
+    background: var(--light-blue);
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+  }
+
+  .hotel-block-title {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--mountain);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .hotel-block-title::before {
+    content: '🏨';
+    font-size: 12px;
+  }
+
+  .hotel-name {
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--forest);
+    margin-bottom: 3px;
+  }
+
+  .hotel-detail {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+
+  .dinner-block {
+    background: #fff7ed;
+    border-radius: 12px;
+    padding: 12px 16px;
+    border-left: 3px solid var(--sand);
+  }
+
+  .dinner-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--sand);
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .dinner-label::before { content: '🍽️'; font-size: 11px; }
+
+  .dinner-text {
+    font-size: 13px;
+    color: #92400e;
+    line-height: 1.5;
+  }
+
+  .tip-block {
+    background: var(--light-gold);
+    border-radius: 10px;
+    padding: 12px 14px;
+    border-left: 3px solid var(--sand);
+    margin-bottom: 12px;
+  }
+
+  .tip-text {
+    font-size: 12px;
+    font-style: italic;
+    color: #92400e;
+    line-height: 1.6;
+  }
+
+
+
+
+  .dinner-block {
+    margin-top: 12px;
+  }
+
+  .dinner-section-title {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--sand);
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .dinner-section-title::before { content: '🍽️'; font-size: 12px; }
+
+  .restaurant-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .restaurant-card {
+    border-radius: 10px;
+    padding: 12px 14px;
+    border-left: 3px solid;
+  }
+
+  .restaurant-card.simple {
+    background: #f9fafb;
+    border-color: #9ca3af;
+  }
+
+  .restaurant-card.midrange {
+    background: #fff7ed;
+    border-color: var(--sand);
+  }
+
+  .restaurant-card.nice {
+    background: #f0f4ff;
+    border-color: var(--mountain);
+  }
+
+  .restaurant-tier {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 3px;
+  }
+
+  .restaurant-card.simple .restaurant-tier { color: #6b7280; }
+  .restaurant-card.midrange .restaurant-tier { color: #92400e; }
+  .restaurant-card.nice .restaurant-tier { color: var(--mountain); }
+
+  .restaurant-name {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 2px;
+  }
+
+  .restaurant-desc {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #4b5563;
+  }
+
+  .restaurant-tag {
+    display: inline-block;
+    font-size: 9px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 100px;
+    margin-right: 4px;
+    margin-top: 4px;
+  }
+
+  .restaurant-card.simple .restaurant-tag { background: #e5e7eb; color: #374151; }
+  .restaurant-card.midrange .restaurant-tag { background: #fde68a; color: #92400e; }
+  .restaurant-card.nice .restaurant-tag { background: #dbeafe; color: #1e40af; }
+
+
+
+  /* ── PHOTO GRID ──────────────────────────────────────────────────────── */
+  .photo-grid-section {
+    padding: 36px 20px;
+    background: var(--mountain);
+  }
+
+  .photo-grid-section .section-eyebrow { color: var(--sand); }
+
+  .photo-grid-section .section-title {
+    color: white;
+    margin-bottom: 16px;
+  }
+
+  .photo-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+    border-radius: 14px;
+    overflow: hidden;
+  }
+
+  .photo-grid-item {
+    position: relative;
+    aspect-ratio: 4/3;
+    overflow: hidden;
+  }
+
+  .photo-grid-item.tall { grid-row: span 2; aspect-ratio: auto; }
+
+  .photo-grid-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+
+  .photo-grid-item:hover img { transform: scale(1.06); }
+
+  .photo-grid-label {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px 10px 8px;
+    background: linear-gradient(transparent, rgba(0,0,0,0.7));
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.9);
+  }
+
+  /* ── BUDGET ──────────────────────────────────────────────────────────── */
+  .budget-section { padding: 36px 20px; background: white; }
+
+  .budget-rows { display: flex; flex-direction: column; gap: 0; }
+
+  .budget-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #f3f4f6;
+    gap: 12px;
+  }
+
+  .budget-row:last-child {
+    border-bottom: none;
+    border-top: 2px solid var(--mountain);
+    margin-top: 4px;
+    padding-top: 16px;
+  }
+
+  .budget-category {
+    font-size: 13px;
+    color: var(--text);
+    font-weight: 400;
+    flex: 1;
+  }
+
+  .budget-row:last-child .budget-category {
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--mountain);
+  }
+
+  .budget-detail {
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+
+  .budget-cost {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--forest);
+    white-space: nowrap;
+  }
+
+  .budget-row:last-child .budget-cost {
+    font-size: 16px;
+    color: var(--mountain);
+  }
+
+  .budget-note {
+    background: var(--light-gold);
+    border-radius: 10px;
+    padding: 14px 16px;
+    border-left: 3px solid var(--sand);
+    margin-top: 16px;
+  }
+
+  .budget-note p {
+    font-size: 12px;
+    font-style: italic;
+    color: #92400e;
+    line-height: 1.6;
+  }
+
+  /* ── CHECKLIST ───────────────────────────────────────────────────────── */
+  .checklist-section { padding: 36px 20px; background: var(--cream); }
+
+  .checklist-items { display: flex; flex-direction: column; gap: 10px; }
+
+  .checklist-item {
+    background: white;
+    border-radius: 12px;
+    padding: 14px 16px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  }
+
+  .checklist-priority {
+    padding: 3px 8px;
+    border-radius: 100px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .priority-asap { background: #fee2e2; color: #991b1b; }
+  .priority-spring { background: #dcfce7; color: #14532d; }
+
+  .checklist-item-content { flex: 1; }
+
+  .checklist-item-name {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 2px;
+  }
+
+  .checklist-item-where {
+    font-size: 11px;
+    color: var(--muted);
+  }
+
+  /* ── CLOSING ─────────────────────────────────────────────────────────── */
+  .closing {
+    position: relative;
+    padding: 60px 24px 80px;
+    text-align: center;
+    overflow: hidden;
+    background: var(--mountain);
+  }
+
+  .closing-bg {
+    position: absolute;
+    inset: 0;
+    background-image: url('https://assets.roadrunner.travel/img/2022/11/Gunnison-3.jpg');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.2;
+  }
+
+  .closing-content { position: relative; z-index: 2; }
+
+  .closing-eyebrow {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--sand);
+    margin-bottom: 16px;
+  }
+
+  .closing-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 700;
+    font-style: italic;
+    color: white;
+    margin-bottom: 12px;
+    line-height: 1.2;
+  }
+
+  .closing-sub {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    color: rgba(255,255,255,0.75);
+    font-style: italic;
+    margin-bottom: 32px;
+    line-height: 1.6;
+  }
+
+  .closing-heart {
+    font-size: 36px;
+    animation: heartbeat 2s ease-in-out infinite;
+  }
+
+  @keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    15% { transform: scale(1.15); }
+    30% { transform: scale(1); }
+    45% { transform: scale(1.08); }
+    60% { transform: scale(1); }
+  }
+
+  /* ── NAV DOTS ────────────────────────────────────────────────────────── */
+  .sticky-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    background: rgba(26,58,92,0.95);
+    backdrop-filter: blur(12px);
+    padding: 10px 8px 14px;
+    display: flex;
+    gap: 4px;
+    justify-content: center;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .sticky-nav::-webkit-scrollbar { display: none; }
+
+  .nav-btn {
+    padding: 6px 12px;
+    border-radius: 100px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.6);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.2s;
+  }
+
+  .nav-btn.active, .nav-btn:hover {
+    background: rgba(255,255,255,0.15);
+    color: white;
+  }
+
+  /* ── DIVIDERS ────────────────────────────────────────────────────────── */
+  .section-divider {
+    height: 4px;
+    background: linear-gradient(to right, var(--mountain), var(--forest), var(--sand));
+  }
+</style>
+</head>
+<body>
+
+<!-- STICKY NAV -->
+<nav class="sticky-nav" id="nav">
+  <button class="nav-btn active" onclick="scrollTo('#cover')">Home</button>
+  <button class="nav-btn" onclick="scrollTo('#overview')">Overview</button>
+  <button class="nav-btn" onclick="scrollTo('#day1')">Day 1</button>
+  <button class="nav-btn" onclick="scrollTo('#day2')">Day 2</button>
+  <button class="nav-btn" onclick="scrollTo('#day3')">Day 3</button>
+  <button class="nav-btn" onclick="scrollTo('#day4')">Day 4</button>
+  <button class="nav-btn" onclick="scrollTo('#day5')">Day 5</button>
+  <button class="nav-btn" onclick="scrollTo('#day6')">Day 6</button>
+  <button class="nav-btn" onclick="scrollTo('#day7')">Day 7</button>
+  <button class="nav-btn" onclick="scrollTo('#budget')">Budget</button>
+</nav>
+
+<!-- COVER -->
+<section class="cover" id="cover">
+  <div class="cover-bg"></div>
+  <div class="cover-overlay"></div>
+  <div class="cover-content">
+    <p class="cover-eyebrow">Stephen &amp; Romana Deutsch</p>
+    <h1 class="cover-title">Our <em>25th</em><br>Anniversary</h1>
+    <p class="cover-subtitle">Colorado National Parks Road Trip</p>
+    <div class="cover-chips">
+      <span class="chip">Sep 19 – 25, 2026</span>
+      <span class="chip">4 National Parks</span>
+      <span class="chip">7 Days</span>
+    </div>
+    <p class="scroll-hint">Scroll</p>
+  </div>
+</section>
+
+<!-- OVERVIEW -->
+<section class="overview" id="overview">
+  <p class="overview-label">The Trip</p>
+  <p class="overview-text">
+    We fly nonstop into Denver and drive a spectacular loop through four of America's most
+    breathtaking national parks — from alpine peaks to ancient cliff dwellings, towering
+    sand dunes to sheer canyon walls. The trip falls just weeks before our 25th anniversary — the perfect way to celebrate together.
+  </p>
+  <div class="stat-row">
+    <div class="stat"><span class="stat-value">4</span><span class="stat-label">Parks</span></div>
+    <div class="stat"><span class="stat-value">7</span><span class="stat-label">Days</span></div>
+    <div class="stat"><span class="stat-value">900</span><span class="stat-label">Miles</span></div>
+    <div class="stat"><span class="stat-value">25</span><span class="stat-label">Years</span></div>
+  </div>
+</section>
+
+<!-- ROUTE LIST -->
+<section class="route-section">
+  <p class="section-eyebrow">The Journey</p>
+  <h2 class="section-title">Day by Day</h2>
+  <div class="route-list">
+    <div class="route-item">
+      <div class="route-day"><div class="day-num">1</div><div class="route-connector"></div></div>
+      <div class="route-info">
+        <p class="route-place">Denver → Estes Park</p>
+        <p class="route-highlight">Fly in · peak elk rut season · mountain welcome</p>
+        <p class="route-hotel">The Inn on Fall River</p>
+      </div>
+    </div>
+    <div class="route-item">
+      <div class="route-day"><div class="day-num">2</div><div class="route-connector"></div></div>
+      <div class="route-info">
+        <p class="route-place">Rocky Mountain National Park</p>
+        <p class="route-highlight">Bear Lake · Trail Ridge Road · alpine tundra</p>
+        <p class="route-hotel">The Inn on Fall River</p>
+      </div>
+    </div>
+    <div class="route-item">
+      <div class="route-day"><div class="day-num">3</div><div class="route-connector"></div></div>
+      <div class="route-info">
+        <p class="route-place">Great Sand Dunes National Park</p>
+        <p class="route-highlight">Tallest dunes in North America · Dark Sky stargazing</p>
+        <p class="route-hotel">Hampton Inn, Alamosa</p>
+      </div>
+    </div>
+    <div class="route-item">
+      <div class="route-day"><div class="day-num">4</div><div class="route-connector"></div></div>
+      <div class="route-info">
+        <p class="route-place">Scenic Drive → Durango</p>
+        <p class="route-highlight">San Juan Mountains · Victorian railroad town</p>
+        <p class="route-hotel">Historic Strater Hotel</p>
+      </div>
+    </div>
+    <div class="route-item">
+      <div class="route-day"><div class="day-num">5</div><div class="route-connector"></div></div>
+      <div class="route-info">
+        <p class="route-place">Mesa Verde National Park</p>
+        <p class="route-highlight">Cliff Palace · ranger tours · The Palace dinner</p>
+        <p class="route-hotel">The Palace Restaurant, Durango</p>
+      </div>
+    </div>
+    <div class="route-item">
+      <div class="route-day"><div class="day-num">6</div><div class="route-connector"></div></div>
+      <div class="route-info">
+        <p class="route-place">Black Canyon → Ouray</p>
+        <p class="route-highlight">Painted Wall · open-air hot springs under stars</p>
+        <p class="route-hotel">Hot Springs Inn, Ouray</p>
+      </div>
+    </div>
+    <div class="route-item">
+      <div class="route-day"><div class="day-num">7</div></div>
+      <div class="route-info">
+        <p class="route-place">Ouray → Denver → Home</p>
+        <p class="route-highlight">Box Canyon Falls · fly home</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- DAY 1 -->
+<article class="day-card" id="day1">
+  <div class="day-hero">
+    <img src="https://www.rockymtnresorts.com/wp-content/uploads/2025/08/GettyImages-1695283572.jpg" alt="Estes Park Colorado" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1570655652364-2e0a67455ac6?w=800&q=80'">
+    <div class="day-hero-overlay"></div>
+    <div class="day-hero-content">
+      <span class="day-tag mountain">Day 1 · Fri Sep 19</span>
+      <h3 class="day-hero-title">Fly In &amp; Arrive</h3>
+      <p class="day-hero-sub">Newark → Denver → Estes Park</p>
+    </div>
+  </div>
+  <div class="day-body">
+    <ul class="activities-list">
+      <li>Fly nonstop EWR → DEN on United (~4.5 hrs) — pick up rental car at Denver airport</li>
+      <li>Drive 1.5 hours north through the foothills to charming Estes Park</li>
+      <li>Evening walk along the Big Thompson River through downtown</li>
+      <li><strong>September is peak elk rut season</strong> — you may hear bulls bugling right from the inn</li>
+    </ul>
+    <div class="hotel-block">
+      <p class="hotel-block-title">Where We're Staying</p>
+      <p class="hotel-name">The Inn on Fall River</p>
+      <p class="hotel-detail">Cozy fireplaces · handcrafted mountain décor · riverfront decks · walking distance to downtown · ~$140–$180/night</p>
+    </div>
+    <div class="dinner-block">
+      <p class="dinner-section-title">Tonight's Dinner Options</p>
+      <div class="restaurant-cards">
+      <div class="restaurant-card simple">
+        <p class="restaurant-tier">🍺 Casual</p>
+        <p class="restaurant-name">Ed's Cantina & Grill</p>
+        <div><span class="restaurant-tag">Mexican</span><span class="restaurant-tag">American</span><span class="restaurant-tag">Riverside</span></div>
+        <p class="restaurant-desc">Lively riverside patio right on Elkhorn Ave. Great margaritas, solid tacos, burritos, and burgers. Perfect for a relaxed first night — no reservations needed and fun mountain-town vibe.</p>
+      </div>
+      <div class="restaurant-card midrange">
+        <p class="restaurant-tier">🍝 Mid-Range</p>
+        <p class="restaurant-name">Mama Rose's Italian Restaurant</p>
+        <div><span class="restaurant-tag">Italian</span><span class="restaurant-tag">Riverside Patio</span><span class="restaurant-tag">$$</span></div>
+        <p class="restaurant-desc">A beloved Estes Park staple on the Riverwalk since 1997. Homestyle Italian classics — fettuccine Alfredo, chicken parmesan, lasagna — in a cozy, candlelit setting with a river patio.</p>
+      </div>
+      <div class="restaurant-card nice">
+        <p class="restaurant-tier">✨ Nice</p>
+        <p class="restaurant-name">Twin Owls Steakhouse</p>
+        <div><span class="restaurant-tag">American</span><span class="restaurant-tag">Steakhouse</span><span class="restaurant-tag">Fine Dining</span></div>
+        <p class="restaurant-desc">Housed in a stunning 1920s stone cabin with mountain views and rustic fireplace ambiance. Organic beef steaks, prime rib, and fresh seafood. One of the most atmospheric restaurants in Estes Park.</p>
+      </div>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- DAY 2 -->
+<article class="day-card" id="day2">
+  <div class="day-hero">
+    <img src="https://www.brynwood.com/wp-content/uploads/sites/30/GettyImages-1359855373.jpg" alt="Rocky Mountain National Park fall foliage" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1448375240586-882707db888b?w=800&q=80'">
+    <div class="day-hero-overlay"></div>
+    <div class="day-hero-content">
+      <span class="day-tag forest">Day 2 · Sat Sep 20</span>
+      <h3 class="day-hero-title">Rocky Mountain National Park</h3>
+      <p class="day-hero-sub">Bear Lake · Trail Ridge Road · elk rut</p>
+    </div>
+  </div>
+  <div class="day-body">
+    <div class="tip-block">
+      <p class="tip-text"><strong>Reserve in advance:</strong> Timed-entry permit required late May through mid-October, 9am–3pm. Only $2 but sells out weeks early — book at recreation.gov as soon as dates are confirmed.</p>
+    </div>
+    <ul class="activities-list">
+      <li><strong>Dawn at Moraine Park</strong> — elk rut at sunrise, bulls bugling across the meadow. One of the most spectacular wildlife experiences in America.</li>
+      <li><strong>Bear Lake Loop &amp; Alberta Falls</strong> — 3.6 miles, easy-moderate. Crystal-clear alpine lake surrounded by golden aspens in full fall color</li>
+      <li><strong>Trail Ridge Road</strong> — drive to 12,183 feet through alpine tundra with 100-mile panoramic views across the Front Range</li>
+      <li>Stop at Many Parks Curve and Forest Canyon Overlooks — sweeping views over the entire park</li>
+    </ul>
+    <div class="hotel-block">
+      <p class="hotel-block-title">Where We're Staying — Night 2</p>
+      <p class="hotel-name">The Inn on Fall River</p>
+      <p class="hotel-detail">Same cozy inn — no need to pack up today</p>
+    </div>
+    <div class="dinner-block">
+      <p class="dinner-section-title">Tonight's Dinner Options</p>
+      <div class="restaurant-cards">
+      <div class="restaurant-card simple">
+        <p class="restaurant-tier">🍕 Casual</p>
+        <p class="restaurant-name">Antonio's Real New York Pizza</p>
+        <div><span class="restaurant-tag">Italian</span><span class="restaurant-tag">Pizza</span><span class="restaurant-tag">Casual</span></div>
+        <p class="restaurant-desc">Named best New York-style pizza in Colorado by the Washington Post. Great slices, calzones, and pasta in a no-fuss setting. Perfect after a big day in the park.</p>
+      </div>
+      <div class="restaurant-card midrange">
+        <p class="restaurant-tier">🌮 Mid-Range</p>
+        <p class="restaurant-name">Casa Grande Mexican Restaurant</p>
+        <div><span class="restaurant-tag">Mexican</span><span class="restaurant-tag">$$</span><span class="restaurant-tag">Riverside</span></div>
+        <p class="restaurant-desc">A 30-year Estes Park institution with recipes handed down from the family's grandmothers in central Mexico. Enchiladas, fajitas, and chile rellenos with a nice riverside patio. Very popular — arrive early.</p>
+      </div>
+      <div class="restaurant-card nice">
+        <p class="restaurant-tier">✨ Nice</p>
+        <p class="restaurant-name">Seasoned Restaurant</p>
+        <div><span class="restaurant-tag">American</span><span class="restaurant-tag">Farm-to-Table</span><span class="restaurant-tag">Fine Dining</span></div>
+        <p class="restaurant-desc">Intimate fine-dining with a small, seasonal menu and big on flavor. Beautifully prepared American dishes — steaks, trout, and creative sides. The best dinner table in Estes Park.</p>
+      </div>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- DAY 3 -->
+<article class="day-card" id="day3">
+  <div class="day-hero">
+    <img src="https://www.nps.gov/common/uploads/grid_builder/grsa/crop16_9/BDEC9BE2-AB28-CF7B-A4DC2FE27B1C8899.jpg?width=1300&quality=90&mode=crop" alt="Great Sand Dunes National Park Colorado" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=800&q=80'">
+    <div class="day-hero-overlay"></div>
+    <div class="day-hero-content">
+      <span class="day-tag sand">Day 3 · Sun Sep 21</span>
+      <h3 class="day-hero-title">Great Sand Dunes</h3>
+      <p class="day-hero-sub">Drive south · tallest dunes in North America</p>
+    </div>
+  </div>
+  <div class="day-body">
+    <ul class="activities-list">
+      <li><strong>Scenic 4.5-hr drive</strong> south on Hwy 285 through the Rockies — mountain passes and aspen groves in peak fall color</li>
+      <li><strong>Star Dune</strong> — hike to the summit of the tallest dune in North America (750 ft). Extraordinary views across the San Luis Valley toward 14,000-ft peaks</li>
+      <li><strong>Medano Creek</strong> — wade across the surreal seasonal stream flowing between the towering dunes and the Sangre de Cristo Mountains</li>
+      <li><strong>Golden-hour sunset</strong> — the light turns the sand deep gold and orange. Stay until dark for world-class stargazing (this is a Dark Sky Park)</li>
+    </ul>
+    <div class="hotel-block">
+      <p class="hotel-block-title">Where We're Staying — Night 3</p>
+      <p class="hotel-name">Hampton Inn Alamosa</p>
+      <p class="hotel-detail">Top-rated in Alamosa · indoor pool &amp; hot tub · included hot breakfast · ~$110–$140/night</p>
+    </div>
+    <div class="dinner-block">
+      <p class="dinner-section-title">Tonight's Dinner Options</p>
+      <div class="restaurant-cards">
+      <div class="restaurant-card simple">
+        <p class="restaurant-tier">🌮 Casual</p>
+        <p class="restaurant-name">Calvillo's Mexican Restaurant</p>
+        <div><span class="restaurant-tag">Mexican</span><span class="restaurant-tag">Casual</span><span class="restaurant-tag">$</span></div>
+        <p class="restaurant-desc">The undisputed local favorite in Alamosa. Raved about by everyone who visits — homemade tortillas, sizzling fajitas, carne asada, and fresh salsa. Vibrant, family-friendly, and very affordable.</p>
+      </div>
+      <div class="restaurant-card midrange">
+        <p class="restaurant-tier">🍺 Mid-Range</p>
+        <p class="restaurant-name">San Luis Valley Brewing Company</p>
+        <div><span class="restaurant-tag">American</span><span class="restaurant-tag">Brewpub</span><span class="restaurant-tag">$$</span></div>
+        <p class="restaurant-desc">Lively local brewery with a full menu of burgers, sandwiches, salads, and pub favorites. Great atmosphere, good value, and the only craft brewery in the San Luis Valley. Fun spot for a post-dunes evening.</p>
+      </div>
+      <div class="restaurant-card nice">
+        <p class="restaurant-tier">✨ Nice</p>
+        <p class="restaurant-name">The Friar's Fork & Sanctuary</p>
+        <div><span class="restaurant-tag">Italian</span><span class="restaurant-tag">Wine Bar</span><span class="restaurant-tag">$$$</span></div>
+        <p class="restaurant-desc">James Beard Award semifinalist, set inside a beautifully restored historic church building. Italian dishes and a thoughtful wine list in a truly unique setting. Reviewers call it a stunning surprise for a small town.</p>
+      </div>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- DAY 4 -->
+<article class="day-card" id="day4">
+  <div class="day-hero">
+    <img src="https://cdn.alltelluride.com/images/content/5921_7624_San_Juan_Skyway_Colorado_lg.jpg" alt="San Juan Skyway scenic drive to Durango Colorado" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1476820865390-c52aeebb9891?w=800&q=80'">
+    <div class="day-hero-overlay"></div>
+    <div class="day-hero-content">
+      <span class="day-tag rust">Day 4 · Mon Sep 22</span>
+      <h3 class="day-hero-title">Scenic Drive to Durango</h3>
+      <p class="day-hero-sub">San Juan Mountains · Victorian railroad town</p>
+    </div>
+  </div>
+  <div class="day-body">
+    <ul class="activities-list">
+      <li><strong>Drive west on Hwy 160</strong> through the San Juan Mountains — high alpine passes, river valleys, and aspen groves in peak fall color</li>
+      <li><strong>Durango lunch stop</strong> — a beautifully preserved Victorian railroad town on the Animas River with great restaurants and galleries</li>
+      <li><strong>Optional:</strong> The Durango &amp; Silverton Narrow Gauge Railroad runs steam trains through the mountains — a spectacular optional excursion</li>
+      <li>Arrive Mesa Verde late afternoon — drive the Mesa Top Loop for sweeping canyon views before dinner</li>
+    </ul>
+    <div class="hotel-block">
+      <p class="hotel-block-title">Where We're Staying — Nights 4 &amp; 5</p>
+      <p class="hotel-name">Historic Strater Hotel (1887)</p>
+      <p class="hotel-detail">Victorian antique décor · cozy hot tub · Diamond Belle Saloon with live piano · 35 min from Mesa Verde · ~$140–$200/night · Mention our anniversary!</p>
+    </div>
+    <div class="dinner-block">
+      <p class="dinner-section-title">Tonight's Dinner Options</p>
+      <div class="restaurant-cards">
+      <div class="restaurant-card simple">
+        <p class="restaurant-tier">🍺 Casual</p>
+        <p class="restaurant-name">Carver Brewing Company</p>
+        <div><span class="restaurant-tag">American</span><span class="restaurant-tag">Brewpub</span><span class="restaurant-tag">$</span></div>
+        <p class="restaurant-desc">A Durango institution beloved by locals and visitors alike. Hearty American pub fare — the Four Corners Steak Sandwich is a must — alongside excellent house-brewed beers. Casual, lively, and great value.</p>
+      </div>
+      <div class="restaurant-card midrange">
+        <p class="restaurant-tier">🌮 Mid-Range</p>
+        <p class="restaurant-name">Chimayo</p>
+        <div><span class="restaurant-tag">Mexican</span><span class="restaurant-tag">Southwestern</span><span class="restaurant-tag">$$</span></div>
+        <p class="restaurant-desc">Downtown Durango's favorite Mexican and Southwestern restaurant with a great outdoor patio. Fresh green chile, classic enchiladas, tacos, and margaritas in a colorful, festive atmosphere.</p>
+      </div>
+      <div class="restaurant-card nice">
+        <p class="restaurant-tier">✨ Nice</p>
+        <p class="restaurant-name">Seasons Rotisserie &amp; Grill</p>
+        <div><span class="restaurant-tag">American</span><span class="restaurant-tag">Fine Dining</span><span class="restaurant-tag">$$$</span></div>
+        <p class="restaurant-desc">One of Durango's premier dining destinations — steaks, salmon, and rotisserie specialties with an outstanding wine list. Beautiful Animas River views from the windows make this a genuinely romantic dinner choice.</p>
+      </div>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- DAY 5: MESA VERDE -->
+<article class="day-card" id="day5">
+  <div class="day-hero">
+    <img src="https://assets.milestoneinternet.com/cdn-cgi/image/f=auto/aramark-parent/visit-mesa-verde/site-images/home/cliff-palace-at-mesa-verde-lodge-and-tours.jpeg?cropX=440&cropW=5120&cropH=3781&width=650&height=480" alt="Mesa Verde National Park Cliff Palace" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=800&q=80'">
+    <div class="day-hero-overlay"></div>
+    <div class="day-hero-content">
+      <span class="day-tag rust">Day 5 · Tue Sep 23</span>
+      <h3 class="day-hero-title">Mesa Verde National Park</h3>
+      <p class="day-hero-sub">Cliff Palace · Ancient cliff dwellings</p>
+    </div>
+  </div>
+
+  <div class="day-body">
+    <div class="tip-block">
+      <p class="tip-text"><strong>Reserve ahead:</strong> Book Cliff Palace and Balcony House ranger tours at recreation.gov — they sell out fast, especially in late September — book as soon as dates are confirmed.</p>
+    </div>
+    <ul class="activities-list">
+      <li><strong>Cliff Palace Ranger Tour</strong> — the largest cliff dwelling in North America, with 150 rooms and 23 kivas built c.1200 CE. A truly awe-inspiring, once-in-a-lifetime experience</li>
+      <li><strong>Balcony House Tour</strong> — a more adventurous dwelling requiring a 32-foot ladder climb and tunnel crawl. Thrilling!</li>
+      <li><strong>Mesa Top Loop Drive</strong> — 6-mile scenic loop past canyon overlooks and additional cliff dwelling sites</li>
+      <li><strong>Chapin Mesa Museum</strong> — fascinating exhibits about the Ancestral Puebloan people and why they left</li>
+    </ul>
+    <div class="dinner-block">
+      <p class="dinner-section-title">Tonight's Dinner Options</p>
+      <div class="restaurant-cards">
+      <div class="restaurant-card simple">
+        <p class="restaurant-tier">🌮 Casual</p>
+        <p class="restaurant-name">Gazpacho New Mexican Restaurant</p>
+        <div><span class="restaurant-tag">Mexican</span><span class="restaurant-tag">Southwestern</span><span class="restaurant-tag">$</span></div>
+        <p class="restaurant-desc">A Durango favorite for authentic New Mexican and Mexican cuisine — green and red chile, enchiladas, burritos, and great margaritas. Colorful, casual, and very satisfying after a long day at Mesa Verde.</p>
+      </div>
+      <div class="restaurant-card midrange">
+        <p class="restaurant-tier">🍝 Mid-Range</p>
+        <p class="restaurant-name">Mama Silvia's Italian Kitchen</p>
+        <div><span class="restaurant-tag">Italian</span><span class="restaurant-tag">Family-Friendly</span><span class="restaurant-tag">$$</span></div>
+        <p class="restaurant-desc">A family-friendly Durango gem with classic Italian comfort dishes — pasta, chicken parmesan, and more — in a cozy, welcoming atmosphere. One of the most consistently praised Italian restaurants in town.</p>
+      </div>
+      <div class="restaurant-card nice">
+        <p class="restaurant-tier">✨ Nice</p>
+        <p class="restaurant-name">The Palace Restaurant</p>
+        <div><span class="restaurant-tag">American</span><span class="restaurant-tag">Fine Dining</span><span class="restaurant-tag">$$$</span></div>
+        <p class="restaurant-desc">One of Durango's most celebrated restaurants, adjacent to the Strater Hotel. Victorian atmosphere, live piano music, and candlelit tables make this a natural choice for a special evening. Exceptional steaks and an extensive wine list.</p>
+      </div>
+      </div>
+    </div>
+    <div class="hotel-block">
+      <p class="hotel-block-title">Where We're Staying — Night 5</p>
+      <p class="hotel-name">Historic Strater Hotel</p>
+      <p class="hotel-detail">Night 2 of 2 at the Strater — same hotel, no need to pack up today</p>
+    </div>
+  </div>
+</article>
+
+<!-- DAY 6 -->
+<article class="day-card" id="day6">
+  <div class="day-hero">
+    <img src="https://media.audubon.org/black-canyon-of-the-gunnison.jpg" alt="Black Canyon of the Gunnison National Park" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=800&q=80'">
+    <div class="day-hero-overlay"></div>
+    <div class="day-hero-content">
+      <span class="day-tag slate">Day 6 · Wed Sep 24</span>
+      <h3 class="day-hero-title">Black Canyon → Ouray</h3>
+      <p class="day-hero-sub">Sheer cliffs · hot springs under the stars</p>
+    </div>
+  </div>
+  <div class="day-body">
+    <ul class="activities-list">
+      <li><strong>Drive north</strong> through the San Juan Mountains on US-550 — one of the most dramatic mountain drives in Colorado</li>
+      <li><strong>Black Canyon of the Gunnison</strong> — 2,000-ft sheer vertical walls, one of the narrowest and deepest canyons in America. Far fewer crowds than other parks.</li>
+      <li><strong>Painted Wall overlook</strong> — Colorado's tallest cliff face, dramatically streaked with pink pegmatite. Genuinely unforgettable.</li>
+      <li><strong>Ouray Hot Springs Pool</strong> — open-air mineral water pools from 75°F to 104°F, surrounded by 13,000-ft peaks. Soaking under the September stars after days of hiking is pure magic.</li>
+    </ul>
+    <div class="hotel-block">
+      <p class="hotel-block-title">Where We're Staying — Night 6</p>
+      <p class="hotel-name">Hot Springs Inn, Ouray</p>
+      <p class="hotel-detail">Private balconies overlooking the Uncompahgre River · steps from the hot springs pool · surrounded by 13,000-ft peaks · ~$120–$160/night</p>
+    </div>
+    <div class="dinner-block">
+      <p class="dinner-section-title">Tonight's Dinner Options</p>
+      <div class="restaurant-cards">
+      <div class="restaurant-card simple">
+        <p class="restaurant-tier">🌮 Casual</p>
+        <p class="restaurant-name">Mi Mexico Family Mexican Restaurant</p>
+        <div><span class="restaurant-tag">Mexican</span><span class="restaurant-tag">Casual</span><span class="restaurant-tag">$</span></div>
+        <p class="restaurant-desc">Ouray's go-to authentic Mexican spot. Locals and travelers alike rave about the food — tacos, burritos, chile verde, and fresh-made salsa. Warm family atmosphere and very friendly service.</p>
+      </div>
+      <div class="restaurant-card midrange">
+        <p class="restaurant-tier">🍔 Mid-Range</p>
+        <p class="restaurant-name">Maggie's Kitchen</p>
+        <div><span class="restaurant-tag">American</span><span class="restaurant-tag">Comfort Food</span><span class="restaurant-tag">$$</span></div>
+        <p class="restaurant-desc">A well-loved Ouray staple in the heart of downtown. Hearty American comfort food — burgers, sandwiches, pasta, and salads — in a fun, relaxed setting with great mountain-town character.</p>
+      </div>
+      <div class="restaurant-card nice">
+        <p class="restaurant-tier">✨ Nice</p>
+        <p class="restaurant-name">Bon Ton Restaurant at the St. Elmo Hotel</p>
+        <div><span class="restaurant-tag">Italian</span><span class="restaurant-tag">American</span><span class="restaurant-tag">Fine Dining</span></div>
+        <p class="restaurant-desc">Ouray's finest restaurant — authentic Italian cuisine and premium steaks in a beautifully preserved Victorian building. Reviewers call it 'Best Italian in the USA.' The perfect way to end an incredible day.</p>
+      </div>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- DAY 7 -->
+<article class="day-card" id="day7">
+  <div class="day-hero">
+    <img src="https://www.colorado.com/sites/default/files/2024-09/TravelingBitners---Town1-Ouary-Colorado.jpg" alt="Ouray Colorado mountain town" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1494546379344-b74f679c4e43?w=800&q=80'">
+    <div class="day-hero-overlay"></div>
+    <div class="day-hero-content">
+      <span class="day-tag mountain">Day 7 · Thu Sep 25</span>
+      <h3 class="day-hero-title">One Last Morning</h3>
+      <p class="day-hero-sub">Ouray → Denver → Home</p>
+    </div>
+  </div>
+  <div class="day-body">
+    <ul class="activities-list">
+      <li><strong>Morning in Ouray</strong> — walk through the charming Victorian downtown, galleries, boutiques, mountain views from every street corner</li>
+      <li><strong>Box Canyon Falls</strong> — a dramatic waterfall roaring through a narrow slot canyon just outside town. Short, easy walk. The perfect final Colorado memory.</li>
+      <li><strong>Drive to Denver</strong> — ~4.5 hours north through Montrose and the Front Range. Beautiful final views of the Rockies.</li>
+      <li>Return rental car at Denver airport and fly nonstop home to Newark</li>
+    </ul>
+    <div class="tip-block">
+      <p class="tip-text">We'll book an afternoon or evening departure from Denver to give ourselves a comfortable morning in Ouray and a relaxed drive.</p>
+    </div>
+  </div>
+</article>
+
+<!-- PHOTO GALLERY -->
+<section class="photo-grid-section">
+  <p class="section-eyebrow" style="color: var(--sand);">The Places</p>
+  <h2 class="section-title" style="color: white;">Colorado in September</h2>
+  <div class="photo-grid">
+    <div class="photo-grid-item tall">
+      <img src="https://www.brynwood.com/wp-content/uploads/sites/30/GettyImages-1359855373.jpg" alt="Colorado mountains" loading="lazy">
+      <div class="photo-grid-label">Rocky Mountains</div>
+    </div>
+    <div class="photo-grid-item">
+      <img src="https://www.nps.gov/common/uploads/grid_builder/grsa/crop16_9/BDEC9BE2-AB28-CF7B-A4DC2FE27B1C8899.jpg?width=600&quality=90&mode=crop" alt="Sand dunes" loading="lazy">
+      <div class="photo-grid-label">Sand Dunes</div>
+    </div>
+    <div class="photo-grid-item">
+      <img src="https://assets.milestoneinternet.com/cdn-cgi/image/f=auto/aramark-parent/visit-mesa-verde/site-images/home/cliff-palace-at-mesa-verde-lodge-and-tours.jpeg?cropX=440&cropW=5120&cropH=3781&width=650&height=480" alt="Mesa Verde" loading="lazy">
+      <div class="photo-grid-label">Mesa Verde</div>
+    </div>
+    <div class="photo-grid-item">
+      <img src="https://www.brynwood.com/wp-content/uploads/sites/30/GettyImages-1359855373.jpg" alt="Fall foliage" loading="lazy">
+      <div class="photo-grid-label">Fall Colors</div>
+    </div>
+    <div class="photo-grid-item">
+      <img src="https://www.colorado.com/sites/default/files/2024-09/TravelingBitners---Town1-Ouary-Colorado.jpg" alt="Ouray Colorado" loading="lazy">
+      <div class="photo-grid-label">Ouray</div>
+    </div>
+  </div>
+</section>
+
+<!-- BUDGET -->
+<section class="budget-section" id="budget">
+  <p class="section-eyebrow">What We're Spending</p>
+  <h2 class="section-title">Trip Budget</h2>
+  <div class="budget-rows">
+    <div class="budget-row">
+      <div><p class="budget-category">Flights (2 people)</p><p class="budget-detail">EWR → DEN nonstop · United Economy</p></div>
+      <p class="budget-cost">$800–$1,200</p>
+    </div>
+    <div class="budget-row">
+      <div><p class="budget-category">Car Rental</p><p class="budget-detail">7 days midsize sedan at Denver</p></div>
+      <p class="budget-cost">$350–$500</p>
+    </div>
+    <div class="budget-row">
+      <div><p class="budget-category">Lodging — 6 Nights</p><p class="budget-detail">Inn on Fall River, Hampton Inn, Strater Hotel, Hot Springs Inn</p></div>
+      <p class="budget-cost">$790–$1,060</p>
+    </div>
+    <div class="budget-row">
+      <div><p class="budget-category">Gas</p><p class="budget-detail">~900-mile Colorado loop</p></div>
+      <p class="budget-cost">$120–$160</p>
+    </div>
+    <div class="budget-row">
+      <div><p class="budget-category">Park Passes</p><p class="budget-detail">America the Beautiful Pass (all 4 parks)</p></div>
+      <p class="budget-cost">$80</p>
+    </div>
+    <div class="budget-row">
+      <div><p class="budget-category">Dining</p><p class="budget-detail">Special dinner + 6 other dinners + lunches</p></div>
+      <p class="budget-cost">$500–$700</p>
+    </div>
+    <div class="budget-row">
+      <div><p class="budget-category">Activities &amp; Misc</p><p class="budget-detail">Hot springs, tours, souvenirs, tips</p></div>
+      <p class="budget-cost">$180–$270</p>
+    </div>
+    <div class="budget-row">
+      <div><p class="budget-category">Total Estimate</p><p class="budget-detail">7 days · 2 people · 4 National Parks</p></div>
+      <p class="budget-cost">~$2,820–$3,970</p>
+    </div>
+  </div>
+  <div class="budget-note">
+    <p><strong>Note:</strong> Flying Economy (not Basic Economy) on United nonstop runs $400–$600/person round trip in September — the most variable line item. Booking 4–6 months in advance and setting a Google Flights price alert can lock in the lower end of this range.</p>
+  </div>
+</section>
+
+<!-- CHECKLIST -->
+<section class="checklist-section">
+  <p class="section-eyebrow">Action Items</p>
+  <h2 class="section-title">Book These Now</h2>
+  <div class="checklist-items">
+    <div class="checklist-item">
+      <span class="checklist-priority priority-asap">ASAP</span>
+      <div class="checklist-item-content">
+        <p class="checklist-item-name">Flights EWR → DEN nonstop</p>
+        <p class="checklist-item-where">united.com · Google Flights · 6+ months ahead</p>
+      </div>
+    </div>
+    <div class="checklist-item">
+      <span class="checklist-priority priority-asap">ASAP</span>
+      <div class="checklist-item-content">
+        <p class="checklist-item-name">Car rental at Denver Airport</p>
+        <p class="checklist-item-where">Costco Travel or major rental · 6+ months ahead</p>
+      </div>
+    </div>
+    <div class="checklist-item">
+      <span class="checklist-priority priority-asap">ASAP</span>
+      <div class="checklist-item-content">
+        <p class="checklist-item-name">Historic Strater Hotel, Durango</p>
+        <p class="checklist-item-where">straterhotel.com · 4–6 months ahead</p>
+      </div>
+    </div>
+    <div class="checklist-item">
+      <span class="checklist-priority priority-asap">ASAP</span>
+      <div class="checklist-item-content">
+        <p class="checklist-item-name">Inn on Fall River, Estes Park</p>
+        <p class="checklist-item-where">innonfallriver.com · 4–6 months ahead</p>
+      </div>
+    </div>
+    <div class="checklist-item">
+      <span class="checklist-priority priority-spring">Spring</span>
+      <div class="checklist-item-content">
+        <p class="checklist-item-name">Rocky Mountain NP timed-entry permit</p>
+        <p class="checklist-item-where">recreation.gov · book the day permits open</p>
+      </div>
+    </div>
+    <div class="checklist-item">
+      <span class="checklist-priority priority-spring">Spring</span>
+      <div class="checklist-item-content">
+        <p class="checklist-item-name">Cliff Palace &amp; Balcony House tours</p>
+        <p class="checklist-item-where">recreation.gov · Mesa Verde · 1–2 months ahead</p>
+      </div>
+    </div>
+    <div class="checklist-item">
+      <span class="checklist-priority priority-spring">Spring</span>
+      <div class="checklist-item-content">
+        <p class="checklist-item-name">Special Celebration Dinner — The Palace, Durango</p>
+        <p class="checklist-item-where">Call restaurant directly · mention our 25th</p>
+      </div>
+    </div>
+    <div class="checklist-item">
+      <span class="checklist-priority priority-spring">Spring</span>
+      <div class="checklist-item-content">
+        <p class="checklist-item-name">Hampton Inn Alamosa</p>
+        <p class="checklist-item-where">hilton.com · 2–4 months ahead</p>
+      </div>
+    </div>
+    <div class="checklist-item">
+      <span class="checklist-priority priority-spring">Spring</span>
+      <div class="checklist-item-content">
+        <p class="checklist-item-name">Hot Springs Inn, Ouray</p>
+        <p class="checklist-item-where">hotspringsinn.com · 2–4 months ahead</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section class="closing">
+  <div class="closing-bg"></div>
+  <div class="closing-content">
+    <p class="closing-eyebrow">September 19 – 25, 2026</p>
+    <h2 class="closing-title">25 Years of Adventure<br>Together</h2>
+    <p class="closing-sub">From the alpine peaks of Rocky Mountain to the<br>ancient cliffs of Mesa Verde — here's to the next<br>25 years, Romana.</p>
+    <div class="closing-heart">❤️</div>
+  </div>
+</section>
+
+<div style="height: 70px;"></div><!-- nav clearance -->
+
+<script>
+  function scrollTo(id) {
+    const el = document.querySelector(id);
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
+  }
+
+  // Update active nav button on scroll
+  const sections = ['cover','overview','day1','day2','day3','day4','day5','day6','day7','budget'];
+  const navBtns = document.querySelectorAll('.nav-btn');
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = entry.target.id;
+        const idx = sections.indexOf(id);
+        navBtns.forEach(b => b.classList.remove('active'));
+        if (idx >= 0) navBtns[idx].classList.add('active');
+      }
+    });
+  }, { threshold: 0.3 });
+
+  sections.forEach(id => {
+    const el = document.getElementById(id);
+    if (el) observer.observe(el);
+  });
+
+  // Scroll active nav button into view
+  navBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      btn.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+    });
+  });
+</script>
+
+</body>
+</html>
