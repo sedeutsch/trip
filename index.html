@@ -195,7 +195,7 @@
 
   .stat-row {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 1px;
     background: rgba(255,255,255,0.1);
     border-radius: 12px;
@@ -755,58 +755,6 @@
     color: var(--muted);
   }
 
-  /* ── CLOSING ─────────────────────────────────────────────────────────── */
-  .closing {
-    position: relative;
-    padding: 60px 24px 80px;
-    text-align: center;
-    overflow: hidden;
-    background: var(--mountain);
-  }
-
-  .closing-bg {
-    position: absolute;
-    inset: 0;
-    background-image: url('https://assets.roadrunner.travel/img/2022/11/Gunnison-3.jpg');
-    background-size: cover;
-    background-position: center;
-    opacity: 0.2;
-  }
-
-  .closing-content { position: relative; z-index: 2; }
-
-  .closing-eyebrow {
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 0.25em;
-    text-transform: uppercase;
-    color: var(--sand);
-    margin-bottom: 16px;
-  }
-
-  .closing-title {
-    font-family: 'Playfair Display', serif;
-    font-size: 32px;
-    font-weight: 700;
-    font-style: italic;
-    color: white;
-    margin-bottom: 12px;
-    line-height: 1.2;
-  }
-
-  .closing-sub {
-    font-family: 'Playfair Display', serif;
-    font-size: 16px;
-    color: rgba(255,255,255,0.75);
-    font-style: italic;
-    margin-bottom: 32px;
-    line-height: 1.6;
-  }
-
-  .closing-heart {
-    font-size: 36px;
-    animation: heartbeat 2s ease-in-out infinite;
-  }
 
   @keyframes heartbeat {
     0%, 100% { transform: scale(1); }
@@ -908,7 +856,7 @@
     <div class="stat"><span class="stat-value">4</span><span class="stat-label">Parks</span></div>
     <div class="stat"><span class="stat-value">7</span><span class="stat-label">Days</span></div>
     <div class="stat"><span class="stat-value">900</span><span class="stat-label">Miles</span></div>
-    <div class="stat"><span class="stat-value">25</span><span class="stat-label">Years</span></div>
+
   </div>
 </section>
 
@@ -1142,9 +1090,12 @@
     <ul class="activities-list">
       <li><strong>Drive west on Hwy 160</strong> through the San Juan Mountains — high alpine passes, river valleys, and aspen groves in peak fall color</li>
       <li><strong>Durango lunch stop</strong> — a beautifully preserved Victorian railroad town on the Animas River with great restaurants and galleries</li>
-      <li><strong>Optional:</strong> The Durango &amp; Silverton Narrow Gauge Railroad runs steam trains through the mountains — a spectacular optional excursion</li>
+      <li><strong>Durango &amp; Silverton Narrow Gauge Railroad</strong> — Board a historic steam train for a breathtaking 3.5-hour journey through the San Juan Mountains along the Animas River gorge. Built in 1882, this is one of the most scenic train rides in America. The round trip from Durango to Silverton takes about 9 hours total — plan this as the centerpiece of Day 4.</li>
       <li>Arrive Mesa Verde late afternoon — drive the Mesa Top Loop for sweeping canyon views before dinner</li>
     </ul>
+    <div class="tip-block" style="background:#e8f0f8; border-left:3px solid #1a3a5c; border-radius:10px; padding:12px 14px; margin-bottom:12px;">
+      <p style="font-size:12px; font-style:italic; color:#1a3a5c; line-height:1.6;"><strong>Book the train in advance:</strong> The Durango &amp; Silverton Narrow Gauge Railroad is extremely popular — reserve tickets at <strong>durangotrain.com</strong> as soon as your dates are confirmed. The full round-trip departs Durango around 8:45am and returns around 5:45pm. Consider arriving in Durango on Day 4 morning (rather than afternoon) to catch the train that same day.</p>
+    </div>
     <div class="hotel-block">
       <p class="hotel-block-title">Where We're Staying — Nights 4 &amp; 5</p>
       <p class="hotel-name">Historic Strater Hotel (1887)</p>
@@ -1336,8 +1287,8 @@
   <h2 class="section-title">Trip Budget</h2>
   <div class="budget-rows">
     <div class="budget-row">
-      <div><p class="budget-category">Flights (2 people)</p><p class="budget-detail">EWR → DEN nonstop · United Economy</p></div>
-      <p class="budget-cost">$800–$1,200</p>
+      <div><p class="budget-category">Flights (2 people)</p><p class="budget-detail">EWR → DEN nonstop · Covered by JetBlue points (~89,000 pts)</p></div>
+      <p class="budget-cost" style="color: var(--forest);">$0 ✓</p>
     </div>
     <div class="budget-row">
       <div><p class="budget-category">Car Rental</p><p class="budget-detail">7 days midsize sedan at Denver</p></div>
@@ -1365,11 +1316,11 @@
     </div>
     <div class="budget-row">
       <div><p class="budget-category">Total Estimate</p><p class="budget-detail">7 days · 2 people · 4 National Parks</p></div>
-      <p class="budget-cost">~$2,820–$3,970</p>
+      <p class="budget-cost">~$2,020–$2,770</p>
     </div>
   </div>
   <div class="budget-note">
-    <p><strong>Note:</strong> Flying Economy (not Basic Economy) on United nonstop runs $400–$600/person round trip in September — the most variable line item. Booking 4–6 months in advance and setting a Google Flights price alert can lock in the lower end of this range.</p>
+    <p><strong>Flights covered by points:</strong> Your ~89,000 JetBlue points transfer to United MileagePlus and cover both seats on the nonstop EWR → DEN round trip entirely. Book through united.com using transferred points — no cash outlay needed for airfare.</p>
   </div>
 </section>
 
@@ -1381,8 +1332,8 @@
     <div class="checklist-item">
       <span class="checklist-priority priority-asap">ASAP</span>
       <div class="checklist-item-content">
-        <p class="checklist-item-name">Flights EWR → DEN nonstop</p>
-        <p class="checklist-item-where">united.com · Google Flights · 6+ months ahead</p>
+        <p class="checklist-item-name">Flights EWR → DEN — Redeem JetBlue Points</p>
+        <p class="checklist-item-where">Transfer ~89k JetBlue points → United MileagePlus · book at united.com</p>
       </div>
     </div>
     <div class="checklist-item">
@@ -1416,6 +1367,13 @@
     <div class="checklist-item">
       <span class="checklist-priority priority-spring">Spring</span>
       <div class="checklist-item-content">
+        <p class="checklist-item-name">Durango &amp; Silverton Narrow Gauge Railroad</p>
+        <p class="checklist-item-where">durangotrain.com · sells out fast · book early</p>
+      </div>
+    </div>
+    <div class="checklist-item">
+      <span class="checklist-priority priority-spring">Spring</span>
+      <div class="checklist-item-content">
         <p class="checklist-item-name">Cliff Palace &amp; Balcony House tours</p>
         <p class="checklist-item-where">recreation.gov · Mesa Verde · 1–2 months ahead</p>
       </div>
@@ -1444,18 +1402,8 @@
   </div>
 </section>
 
-<!-- CLOSING -->
-<section class="closing">
-  <div class="closing-bg"></div>
-  <div class="closing-content">
-    <p class="closing-eyebrow">September 19 – 25, 2026</p>
-    <h2 class="closing-title">25 Years of Adventure<br>Together</h2>
-    <p class="closing-sub">From the alpine peaks of Rocky Mountain to the<br>ancient cliffs of Mesa Verde — here's to the next<br>25 years, Romana.</p>
-    <div class="closing-heart">❤️</div>
-  </div>
-</section>
 
-<div style="height: 70px;"></div><!-- nav clearance -->
+<div style="height: 70px;"></div>
 
 <script>
   function scrollTo(id) {
